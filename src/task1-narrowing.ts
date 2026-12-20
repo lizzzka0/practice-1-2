@@ -38,4 +38,4 @@ export function moveAnimal(animal: Fish | Bird): string {
   else {
     return "Летит";
   }
-Ъ}
+}

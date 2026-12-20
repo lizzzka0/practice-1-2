@@ -13,8 +13,8 @@ export function assertValidConfig(data: unknown): asserts data is AppConfig {
     data === null ||
     !("apiUrl" in data) ||
     !("timeout" in data) ||
-    typeof (data as any).apiUrl !== "string" ||
-    typeof (data as any).timeout !== "number"
+    typeof data.apiUrl !== "string" ||
+    typeof data.timeout !== "number"
   ) {
     throw new Error("Invalid config");
   }
